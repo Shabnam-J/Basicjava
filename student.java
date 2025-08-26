@@ -4,7 +4,7 @@ public class student
         int age=25;
         string name="shabnam bashir";
         System.out.println("Age = " + age);
-        System.out.println("name = " + name);
+
 
     }
 }
